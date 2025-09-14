@@ -9,14 +9,13 @@
 
 <body>
     <script>
-        var Math = (prompt("Enter your Math marks"));
-        var Eng = (prompt("Enter your Eng marks"));
-        var Urdu = (prompt("Enter your Urdu marks"));
-        var Phy = (prompt("Enter your Phy marks"));
-        var Che = (prompt("Enter your Che marks"));
+        var Math = +(prompt("Enter your Math marks"));
+        var Eng = +(prompt("Enter your Eng marks"));
+        var Urdu = +(prompt("Enter your Urdu marks"));
+        var Phy = +(prompt("Enter your Phy marks"));
+        var Che = +(prompt("Enter your Che marks"));
 
         var obtainedMarks = Math + Eng + Urdu + Phy + Che;
-        // var totalMarks = "500";
         var percentage = (obtainedMarks / 500) * 100;
         if (percentage >= 80) {
             alert("You have secured A1 grade!")
